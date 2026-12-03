@@ -1,5 +1,7 @@
 # Painel de Clientes
 
+[![CI](https://github.com/Almonfr3y/processo-seletivo-banestes/actions/workflows/ci.yml/badge.svg)](https://github.com/Almonfr3y/processo-seletivo-banestes/actions/workflows/ci.yml)
+
 Sistema web para consulta e cadastro de clientes, contas e agências, desenvolvido para a etapa prática do processo seletivo de estágio em TI do Banestes.
 
 Os dados são lidos **em tempo de execução** de uma planilha do Google (formato CSV), via Fetch API.
@@ -14,6 +16,12 @@ Os dados são lidos **em tempo de execução** de uma planilha do Google (format
 - **Cadastro de cliente** com validação (React Hook Form + Zod). O cliente é salvo apenas em memória, com id gerado no navegador, e aparece na lista até a página ser recarregada.
 - Botão **"Atualizar dados"**, que lê a planilha novamente sem perder os clientes cadastrados na sessão.
 - Interface **responsiva** (celular, tablet e desktop) com **tema escuro** automático.
+
+## Capturas de tela
+
+![Lista de clientes com busca e filtros](docs/captura-lista.png)
+
+![Detalhes do cliente com resumo financeiro e agência](docs/captura-detalhe.png)
 
 ## Tecnologias
 
