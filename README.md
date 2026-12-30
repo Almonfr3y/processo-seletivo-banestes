@@ -6,6 +6,8 @@ Sistema web para consulta e cadastro de clientes, contas e agências, desenvolvi
 
 Os dados são lidos **em tempo de execução** de uma planilha do Google (formato CSV), via Fetch API.
 
+🔗 **Acesse o projeto:** https://processo-seletivo-banestes.vercel.app
+
 ## Funcionalidades
 
 - **Lista de clientes** com os dados principais, **10 clientes por página**.
